@@ -1,16 +1,16 @@
 {
 	"name": "vscode-language-pack-zh-hans",
-	"displayName": "Chinese (Simplified) (简体中文) Language Pack for Visual Studio Code",
-	"description": "Language pack extension for Chinese (Simplified)",
-	"version": "1.148.0",
+	"displayName": "Chinese (Simplified) 简体中文 Language Pack — Grok Build IDE 适配版",
+	"description": "简体中文语言包（基于微软 vscode-loc，MIT）。含 Grok Build IDE 3.33.x 专有词条与术语统一：智能体/对话/仓库/标签页/工作区/工作进程/额度；Cursor 专名保留英文。",
+	"version": "1.148.1",
 	"publisher": "MS-CEINTL",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/Microsoft/vscode-loc"
+		"url": "https://github.com/wuwuzhazha/grok-build-ide-zh-hans"
 	},
 	"license": "SEE MIT LICENSE IN LICENSE.md",
 	"engines": {
-		"vscode": "^1.148.0"
+		"vscode": "^1.90.0"
 	},
 	"icon": "languagepack.png",
 	"categories": [
@@ -412,5 +412,6 @@
 	},
 	"scripts": {
 		"update": "cd ../vscode && npm run update-localization-extension zh-hans"
-	}
+	},
+	"homepage": "https://github.com/wuwuzhazha/grok-build-ide-zh-hans"
 }
